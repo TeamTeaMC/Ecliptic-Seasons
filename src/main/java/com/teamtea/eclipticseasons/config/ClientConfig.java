@@ -90,6 +90,7 @@ public class ClientConfig {
         public static ModConfigSpec.BooleanValue flowerOnGrass;
         public static ModConfigSpec.BooleanValue seasonalGrassColorChange;
         public static ModConfigSpec.BooleanValue seasonalColorChangeExtend;
+        public static ModConfigSpec.BooleanValue seasonalDryFoliageColorChange;
         public static ModConfigSpec.BooleanValue smootherSeasonalGrassColorChange;
         public static ModConfigSpec.ConfigValue<List<? extends String>> seasonalColorOverrides;
         public static ModConfigSpec.BooleanValue foliageUnderTree;
@@ -148,6 +149,8 @@ public class ClientConfig {
                     .define("SeasonalGrassColorChange", true);
             seasonalColorChangeExtend = builder.comment("Extend seasonal color shifts to birch, spruce, and mangrove leaves.")
                     .define("SeasonalColorChangeExtend", true);
+            seasonalDryFoliageColorChange = builder.comment("Apply seasonal color shifts to leaf litter. When off, leaf litter keeps its vanilla dry foliage colors.")
+                    .define("SeasonalDryFoliageColorChange", true);
             foliageUnderTree = builder.comment("Visual detail: Adds a brownish, withered foliage effect under trees during Autumn.")
                     .define("FoliageUnderTree", false);
 
