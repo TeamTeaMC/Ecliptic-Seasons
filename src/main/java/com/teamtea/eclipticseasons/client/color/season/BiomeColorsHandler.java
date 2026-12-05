@@ -166,7 +166,8 @@ public class BiomeColorsHandler {
     public static final ColorResolver DRY_FOLIAGE_COLOR = (biome, posX, posZ) ->
     {
         int originColor = biome.getDryFoliageColor();
-        if (ClientConfig.Renderer.seasonalGrassColorChange.get()) {
+        if (ClientConfig.Renderer.seasonalGrassColorChange.get()
+                && ClientConfig.Renderer.seasonalDryFoliageColorChange.get()) {
             BiomeColor.Instance biomeColor = getBiomeColor(biome, originColor);
             if (biomeColor != null) {
                 ColorMode.Instance instance = biomeColor.foliageColor().get(ClientCon.nowSolarTerm);

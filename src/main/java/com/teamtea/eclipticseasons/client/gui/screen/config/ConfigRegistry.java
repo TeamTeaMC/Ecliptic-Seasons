@@ -231,6 +231,7 @@ public class ConfigRegistry {
                 ClientConfig.Renderer.flowerOnGrass,
                 ClientConfig.Renderer.seasonalGrassColorChange,
                 ClientConfig.Renderer.seasonalColorChangeExtend,
+                ClientConfig.Renderer.seasonalDryFoliageColorChange,
                 // ClientConfig.Renderer.smootherSeasonalGrassColorChange,
                 // ClientConfig.Renderer.snowInFence,
                 ClientConfig.Renderer.extraSnowLayer
