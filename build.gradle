@@ -279,10 +279,10 @@ dependencies {
     println("----Scan onlyMainRuntimeOnly libs end----")
 
 
-    compileOnly "curse.maven:distant-horizons-508933:7948175"
+    implementation "curse.maven:distant-horizons-508933:10154168"
 
     implementation "curse.maven:patchouli-306770:6842247"
-    implementation "curse.maven:ageratum-1500610:7854451"
+    compileOnly "curse.maven:ageratum-1500610:7854451"
     compileOnly "curse.maven:kubejs-238086:7143884"
     compileOnly "curse.maven:modern-ui-352491:6956436"
 
