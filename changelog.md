@@ -1,1 +1,1 @@
-- Config option to stop seasonal leaf litter tinting (#204) Thanks to [@RoseHobgoblin](https://github.com/RoseHobgoblin).
+- Fixed a server-side error when applying a Salt Wand selection that could interrupt the action and leave doors and other blocks unresponsive (#216).
