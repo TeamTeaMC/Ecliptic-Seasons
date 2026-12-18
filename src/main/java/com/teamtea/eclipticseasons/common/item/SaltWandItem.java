@@ -101,8 +101,9 @@ public class SaltWandItem extends Item {
             SimpleNetworkHandler.send(players, new EmptyMessage());
 
             // For now, we can use this to push update
+            LevelChunk clickedChunk = level.getChunkAt(clickedPos);
             BlockState clickState = level.getBlockState(clickedPos);
-            level.markAndNotifyBlock(clickedPos,null,
+            level.markAndNotifyBlock(clickedPos,clickedChunk,
                     clickState,
                     clickState,
                     Block.UPDATE_CLIENTS,0);
